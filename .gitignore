@@ -1,9 +1,6 @@
 # ambiente virtual criado pelo uv (recriado com `uv sync`)
 .venv/
 
-# CSVs do UNSW-NB15 (baixados pelo próprio notebook)
-dados/
-
 # arquivos temporários do Python e do Jupyter
 __pycache__/
 .ipynb_checkpoints/
